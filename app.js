@@ -1,6 +1,6 @@
 'use strict';
 /* ============================================================
-   Time is Money — wasted-time tracker
+   RedTime — wasted-time tracker
    Pure client-side. Everything in localStorage. No network.
    ============================================================ */
 
@@ -740,7 +740,7 @@ function importData(file) {
     if (!res.ok) {
       showToast(res.error === 'invalid-json' ? '⚠️ Invalid backup file'
         : res.error === 'too-large' ? '⚠️ Backup file too large'
-        : '⚠️ Not a Time is Money backup');
+        : '⚠️ Not a RedTime backup');
       return;
     }
     if (!confirm('Replace your current settings and sessions with this backup?')) return;

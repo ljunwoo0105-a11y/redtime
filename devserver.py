@@ -20,5 +20,5 @@ class NoCacheHandler(SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8042
-    print(f"Serving Time is Money at http://localhost:{port}  (no-cache dev mode)")
+    print(f"Serving RedTime at http://localhost:{port}  (no-cache dev mode)")
     ThreadingHTTPServer(("127.0.0.1", port), NoCacheHandler).serve_forever()

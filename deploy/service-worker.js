@@ -1,4 +1,4 @@
-/* Time is Money — service worker
+/* RedTime — service worker
    Network-first so the latest code always wins when online; cache is only
    a fallback for offline. (Cache-first would serve stale builds.) */
 const CACHE = 'tim-v3';

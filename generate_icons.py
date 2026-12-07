@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate app icons for Time is Money (dark teal background + gold $ + clock ring).
+"""Generate app icons for RedTime (dark teal background + gold $ + clock ring).
 
 Run:  python generate_icons.py
 Outputs PNGs into ./icons/

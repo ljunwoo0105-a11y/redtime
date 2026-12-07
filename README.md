@@ -1,4 +1,4 @@
-# Time is Money ⏱️💸
+# RedTime ⏱️💸
 
 A tracker that makes you **feel the money cost of wasted time**. Start a timer,
 label what you're doing (Instagram, gaming, YouTube, movies…), and watch the
